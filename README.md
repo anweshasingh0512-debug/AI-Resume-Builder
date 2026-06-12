@@ -1,4 +1,4 @@
-# AI Resume Builder
+# ResumeForge (Live and Deployed)
 
 A resume builder website created using AI-assisted development tools.
 
@@ -8,14 +8,26 @@ This project helps users create clean and professional resumes easily through a 
 
 ## Features
 
-* Resume creation
-* Easy editing
-* Responsive design
-* Simple UI
+- Create and edit professional resumes
+- Manage multiple resume sections
+- Responsive design for different devices
+- Clean and user-friendly interface
 
 ## Live Website
 
 https://resumeforge-app.base44.app
+
+## Future Improvements
+
+- More resume templates
+- PDF export functionality
+- Resume customization options
+- User authentication
+
+  <img width="1450" height="834" alt="image" src="https://github.com/user-attachments/assets/e4413c03-41e2-495c-81fa-a7d0be005f68" />
+  <img width="1436" height="817" alt="image" src="https://github.com/user-attachments/assets/8125e2de-36cd-4948-8b2a-80e913b39d52" />
+
+
 
 ## Note
 
