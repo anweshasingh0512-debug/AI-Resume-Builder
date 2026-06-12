@@ -24,10 +24,10 @@ https://resumeforge-app.base44.app
 - Resume customization options
 - User authentication
 
+## Screenshots
+
   <img width="1450" height="834" alt="image" src="https://github.com/user-attachments/assets/e4413c03-41e2-495c-81fa-a7d0be005f68" />
   <img width="1436" height="817" alt="image" src="https://github.com/user-attachments/assets/8125e2de-36cd-4948-8b2a-80e913b39d52" />
-
-
 
 ## Note
 
